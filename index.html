@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Noobaladiyah 9 - Rewards Center</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            background:
+                linear-gradient(#0008, #0008),
+                url("images/noobaladiyah9background.webp");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        nav {
+            background: black;
+            padding: 12px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-brand img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .nav-brand h2 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        nav span {
+            color: #aaa;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .reward-box {
+            background: #080808;
+            color: white;
+            padding: 45px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 25px #0008;
+        }
+
+        .tag {
+            display: inline-block;
+            background: forestgreen;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .description {
+            color: #aaa;
+            line-height: 1.6;
+        }
+
+        .reward {
+            background: linear-gradient(135deg, #183b20, #276d36);
+            color: white;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+
+        .reward h2 {
+            font-size: 26px;
+        }
+
+        .reward p {
+            color: #ddd;
+        }
+
+        .status {
+            color: #7ee787;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+
+        button, .secondary-button {
+            display: inline-block;
+            text-decoration: none;
+            background: green;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover, .secondary-button:hover {
+            background: greenyellow;
+            color: black;
+            transform: scale(1.04);
+        }
+
+        .main-button {
+            padding: 17px 35px;
+            font-size: 16px;
+        }
+
+        .info-section {
+            margin-top: 35px;
+            text-align: left;
+        }
+
+        .info-section h2 {
+            font-size: 20px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 12px;
+        }
+
+        .info-section p {
+            color: #aaa;
+            line-height: 1.6;
+        }
+
+        .button-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .secondary-button {
+            background: #222;
+            border: 1px solid #444;
+            text-align: center;
+        }
+
+        .secondary-button:hover {
+            background: #444;
+            color: white;
+        }
+
+        .note {
+            font-size: 12px;
+            color: #999;
+            margin-top: 25px;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 25px;
+            text-shadow: 1px 1px 4px black;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 12px 5%;
+            }
+
+            .nav-brand h2 {
+                font-size: 16px;
+            }
+
+            nav span {
+                font-size: 10px;
+            }
+
+            .container {
+                margin: 20px auto;
+            }
+
+            .reward-box {
+                padding: 30px 18px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .button-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-brand">
+            <img src="images/noobaladiyah9logo.webp"
+                 alt="Noobaladiyah 9 Logo">
+            <h2>Noobaladiyah 9</h2>
+        </div>
+
+        <span>REWARDS CENTER</span>
+    </nav>
+
+    <div class="container">
+
+        <div class="reward-box">
+
+            <span class="tag">SPECIAL REWARD</span>
+
+            <h1>Welcome, Player!</h1>
+
+            <p class="description">
+                Welcome to the official Noobaladiyah 9 Rewards Center.
+                Explore available rewards and exclusive player benefits.
+            </p>
+
+            <div class="reward">
+
+                <h2>EXCLUSIVE REWARD</h2>
+
+                <p>
+                    A special surprise is waiting for eligible players.
+                </p>
+
+                <h1>???</h1>
+
+                <p class="status">
+                    ● REWARD AVAILABLE
+                </p>
+
+            </div>
+
+            <p>
+                Your reward is ready to be claimed.
+            </p>
+
+            <button class="main-button" onclick="claimReward()">
+                CLAIM YOUR REWARD
+            </button>
+
+            <div class="info-section">
+
+                <h2>Reward Information</h2>
+
+                <p>
+                    Find out more about the current reward, eligibility
+                    requirements, and how to claim your benefits.
+                </p>
+
+                <div class="button-list">
+
+                    <a class="secondary-button" href="watched.html">
+                        View Reward Details
+                    </a>
+
+                    <a class="secondary-button" href="watched.html">
+                        Check Eligibility
+                    </a>
+
+                    <a class="secondary-button" href="watched.html">
+                        Reward Instructions
+                    </a>
+
+                    <a class="secondary-button" href="watched.html">
+                        Frequently Asked Questions
+                    </a>
+
+                </div>
+
+            </div>
+
+            <p class="note">
+                Noobaladiyah 9 Rewards Center
+            </p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Noobaladiyah 9. All rights reserved.
+    </footer>
+
+    <script>
+        function claimReward() {
+            const sounds = [
+                "sounds/laugh.mp3",
+                "sounds/otherlaugh.ogg",
+                "sounds/Va_hurt1.ogg"
+            ];
+
+            sounds.forEach(src => {
+                const audio = new Audio(src);
+                audio.loop = true;
+                audio.volume = 1;
+
+                audio.play().catch(error => {
+                    console.log("Audio playback failed:", error);
+                });
+            });
+
+            window.location.href = "reward.html";
+        }
+    </script>
+
+</body>
+</html>

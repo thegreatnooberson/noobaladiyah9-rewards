@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LOSER</title>
+
+    <style>
+        body {
+            background-color: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            margin: 0;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .content {
+            position: relative;
+            isolation: isolate;
+            padding: 30px;
+            max-width: 650px;
+        }
+
+        /* Noober's background layer */
+        .noober-layer {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .noober-layer img {
+            width: 300px;
+            height: auto;
+            opacity: 0.3;
+            animation: spin 0.5s linear infinite;
+        }
+
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        h1 {
+            color: red;
+        }
+
+        button {
+            padding: 12px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <audio src="sounds/laugh.mp3" autoplay loop></audio>
+    <audio src="sounds/otherlaugh.ogg" autoplay loop></audio>
+    <audio src="sounds/Va_hurt1.ogg" autoplay loop></audio>
+
+    <div class="content">
+
+        <div class="noober-layer">
+            <img src="images/NOOBER%20THUMPS.png" alt="Noober">
+        </div>
+
+        <h1>YOU IDIOT.</h1>
+
+        <h2>There was no reward, how did you fall for it?</h2>
+
+        <p>Next time, don't be very foolish! Rewards are claimed IN the game, not outside!</p>
+
+        <h2>HAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAH</h2>
+
+        <p>Made by: Noober!</p>
+
+        <button onclick="window.location.href='index.html'">
+            Return to homepage
+        </button>
+
+    </div>
+
+</body>
+</html>
